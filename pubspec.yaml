@@ -1,0 +1,35 @@
+name: flutter_lecgen_qr
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  gal: ^2.3.2
+  mobile_scanner: ^7.1.4
+  path_provider: ^2.1.5
+  qr_flutter: ^4.1.0
+  share_plus: ^12.0.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/IconoQRSam02.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/IconoQRSam02.png"
+
